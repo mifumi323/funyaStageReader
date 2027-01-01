@@ -10,7 +10,7 @@
 |---|---|---|
 | ふにゃ1 | [funya1](funya1/README.md) | 対応済み |
 | ふにゃ2 | [funya2](funya2/README.md) | 対応済み (スクリプトはテキストとして取り出すのみ) |
-| ふにゃ3 | funya3 | 予定 |
+| ふにゃ3 | [funya3](funya3/README.md) | 対応済み |
 
 ## 動作環境
 

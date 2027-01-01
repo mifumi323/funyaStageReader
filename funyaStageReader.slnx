@@ -3,4 +3,6 @@
   <Project Path="funya1/funya1.csproj" />
   <Project Path="funya2.Tests/funya2.Tests.csproj" />
   <Project Path="funya2/funya2.csproj" />
+  <Project Path="funya3.Tests/funya3.Tests.csproj" />
+  <Project Path="funya3/funya3.csproj" />
 </Solution>
